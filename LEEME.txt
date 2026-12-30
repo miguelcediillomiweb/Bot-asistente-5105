@@ -1,0 +1,25 @@
+ASISTENTE RUTA 5105 — PROTOTIPO 1
+=================================
+Estructura:
+- index.html
+- css/robot.css
+- js/robot.js
+
+Qué incluye:
+- Personaje 2D/2.5D construido con HTML/CSS (sin imágenes externas).
+- Respiración/flotación, parpadeo, saludo, guiño, pensamiento, sorpresa, corazones,
+  baile, celebración y sueño.
+- Accesorios automáticos por clima: gorro y bufanda (<15 °C), lentes (>=25 °C),
+  paraguas cuando Open-Meteo detecta precipitación.
+- Consulta gratuita a Open-Meteo para Reyes Acozac/Tecámac; actualización cada 30 min.
+- Simuladores de clima y botones de prueba.
+
+Cómo probar:
+Abre index.html con conexión a internet. Para publicarlo, sube la carpeta completa
+a GitHub Pages conservando las rutas css/ y js/.
+
+Importante:
+Esta primera entrega es un prototipo visual 2.5D, no un GLB/3D articulado. El personaje
+está dibujado en CSS y permite probar ya la lógica de animación, clima y reacciones.
+Para igualarlo exactamente a la imagen original y pasar a 3D real se necesitará
+usar la imagen de referencia como guía y modelar/reconstruir el personaje.
