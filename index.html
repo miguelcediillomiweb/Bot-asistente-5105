@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b35">
+  <title>Asistente Ruta 5105 · Prototipo</title>
+  <link rel="stylesheet" href="css/robot.css">
+</head>
+<body>
+  <main class="demo">
+    <header class="top">
+      <div><span class="eyebrow">GRUPO PEÑAFIEL</span><h1>Asistente Ruta 5105</h1><p>Prototipo interactivo del personaje</p></div>
+      <div class="weather" id="weather"><span class="weather-icon">⛅</span><span><b id="temp">--°C</b><small id="weatherText">Consultando clima…</small></span></div>
+    </header>
+
+    <section class="stage" aria-label="Personaje animado">
+      <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+      <div class="robot-wrap" id="robot" role="button" tabindex="0" aria-label="Toca al asistente para que reaccione">
+        <div class="shadow"></div>
+        <div class="robot">
+          <div class="arm arm-left"><div class="hand"><i></i><i></i><i></i></div></div>
+          <div class="arm arm-right"><div class="hand"><i></i><i></i><i></i></div></div>
+          <div class="head">
+            <div class="head-cap"></div>
+            <div class="face">
+              <div class="eyes"><span class="eye eye-left"></span><span class="eye eye-right"></span></div>
+              <div class="mouth"></div>
+              <div class="cheek cheek-left"></div><div class="cheek cheek-right"></div>
+            </div>
+            <div class="ear ear-left"></div><div class="ear ear-right"></div>
+            <div class="neck"></div>
+          </div>
+          <div class="body">
+            <div class="shoulder shoulder-left"></div><div class="shoulder shoulder-right"></div>
+            <div class="chest">
+              <div class="chest-light"></div>
+              <div class="shield"><span>RUTA</span><b>5105</b></div>
+            </div>
+            <div class="belt"></div>
+          </div>
+          <div class="legs"><div class="leg leg-left"><div class="foot"></div></div><div class="leg leg-right"><div class="foot"></div></div></div>
+          <div class="accessory" id="accessory"></div>
+          <div class="weather-fx" id="weatherFx"></div>
+        </div>
+      </div>
+      <div class="speech" id="speech" aria-live="polite">¡Hola! Soy tu asistente de Ruta 5105.</div>
+      <div class="status"><span class="pulse"></span><span id="mood">¡Listo para ayudarte!</span></div>
+    </section>
+
+    <section class="controls">
+      <h2>Prueba sus movimientos y reacciones</h2>
+      <div class="buttons">
+        <button data-action="hello">👋 Saludar</button><button data-action="wink">😉 Guiñar</button>
+        <button data-action="think">🤔 Pensar</button><button data-action="surprise">😮 Sorpresa</button>
+        <button data-action="love">💙 Corazones</button><button data-action="dance">🕺 Bailar</button>
+        <button data-action="celebrate">🎉 Celebrar pedido</button><button data-action="sleep">😴 Dormir</button>
+      </div>
+      <div class="buttons secondary">
+        <button data-weather="cold">❄️ Simular frío</button><button data-weather="hot">☀️ Simular calor</button>
+        <button data-weather="rain">🌧️ Simular lluvia</button><button data-weather="clear">🌤️ Clima agradable</button>
+      </div>
+      <p class="note">Las simulaciones son para probar los accesorios. El modo automático consulta el clima de Reyes Acozac/Tecámac.</p>
+    </section>
+    <footer>Personaje digital · Ruta 5105</footer>
+  </main>
+  <script src="js/robot.js"></script>
+</body>
+</html>
