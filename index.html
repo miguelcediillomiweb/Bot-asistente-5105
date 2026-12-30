@@ -1,69 +1,31 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071b35">
-  <title>Asistente Ruta 5105 · Prototipo</title>
-  <link rel="stylesheet" href="css/robot.css">
-</head>
-<body>
-  <main class="demo">
-    <header class="top">
-      <div><span class="eyebrow">GRUPO PEÑAFIEL</span><h1>Asistente Ruta 5105</h1><p>Prototipo interactivo del personaje</p></div>
-      <div class="weather" id="weather"><span class="weather-icon">⛅</span><span><b id="temp">--°C</b><small id="weatherText">Consultando clima…</small></span></div>
-    </header>
-
-    <section class="stage" aria-label="Personaje animado">
-      <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-      <div class="robot-wrap" id="robot" role="button" tabindex="0" aria-label="Toca al asistente para que reaccione">
-        <div class="shadow"></div>
-        <div class="robot">
-          <div class="arm arm-left"><div class="hand"><i></i><i></i><i></i></div></div>
-          <div class="arm arm-right"><div class="hand"><i></i><i></i><i></i></div></div>
-          <div class="head">
-            <div class="head-cap"></div>
-            <div class="face">
-              <div class="eyes"><span class="eye eye-left"></span><span class="eye eye-right"></span></div>
-              <div class="mouth"></div>
-              <div class="cheek cheek-left"></div><div class="cheek cheek-right"></div>
-            </div>
-            <div class="ear ear-left"></div><div class="ear ear-right"></div>
-            <div class="neck"></div>
-          </div>
-          <div class="body">
-            <div class="shoulder shoulder-left"></div><div class="shoulder shoulder-right"></div>
-            <div class="chest">
-              <div class="chest-light"></div>
-              <div class="shield"><span>RUTA</span><b>5105</b></div>
-            </div>
-            <div class="belt"></div>
-          </div>
-          <div class="legs"><div class="leg leg-left"><div class="foot"></div></div><div class="leg leg-right"><div class="foot"></div></div></div>
-          <div class="accessory" id="accessory"></div>
-          <div class="weather-fx" id="weatherFx"></div>
-        </div>
-      </div>
-      <div class="speech" id="speech" aria-live="polite">¡Hola! Soy tu asistente de Ruta 5105.</div>
-      <div class="status"><span class="pulse"></span><span id="mood">¡Listo para ayudarte!</span></div>
-    </section>
-
-    <section class="controls">
-      <h2>Prueba sus movimientos y reacciones</h2>
-      <div class="buttons">
-        <button data-action="hello">👋 Saludar</button><button data-action="wink">😉 Guiñar</button>
-        <button data-action="think">🤔 Pensar</button><button data-action="surprise">😮 Sorpresa</button>
-        <button data-action="love">💙 Corazones</button><button data-action="dance">🕺 Bailar</button>
-        <button data-action="celebrate">🎉 Celebrar pedido</button><button data-action="sleep">😴 Dormir</button>
-      </div>
-      <div class="buttons secondary">
-        <button data-weather="cold">❄️ Simular frío</button><button data-weather="hot">☀️ Simular calor</button>
-        <button data-weather="rain">🌧️ Simular lluvia</button><button data-weather="clear">🌤️ Clima agradable</button>
-      </div>
-      <p class="note">Las simulaciones son para probar los accesorios. El modo automático consulta el clima de Reyes Acozac/Tecámac.</p>
-    </section>
-    <footer>Personaje digital · Ruta 5105</footer>
-  </main>
-  <script src="js/robot.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#06172a"><title>Asistente Ruta 5105</title><link rel="stylesheet" href="css/robot.css"></head>
+<body><main class="app"><header><small>GRUPO PEÑAFIEL</small><h1>Asistente Ruta 5105</h1><p>Tu compañero de ruta está listo para ayudarte.</p></header>
+<section class="stage"><div class="glow"></div><div class="robot" id="robot" role="img" aria-label="Robot Ruta 5105">
+<svg viewBox="0 0 600 650" aria-label="Robot blanco y azul Ruta 5105">
+<defs><linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cbd9e3"/></linearGradient><linearGradient id="blue" x2="0" y2="1"><stop stop-color="#7be4ff"/><stop offset="1" stop-color="#078bc8"/></linearGradient><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#142d3d"/><stop offset="1" stop-color="#020a12"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<ellipse cx="300" cy="615" rx="155" ry="20" fill="#000" opacity=".5" filter="url(#shadow)"/>
+<!-- brazos -->
+<g stroke="#7c9eae" stroke-width="5"><path d="M185 365 Q112 340 60 285" fill="none" stroke-width="48" stroke-linecap="round"/><path d="M415 365 Q488 340 540 285" fill="none" stroke-width="48" stroke-linecap="round"/></g>
+<path d="M185 365 Q112 340 60 285" fill="none" stroke="url(#white)" stroke-width="40" stroke-linecap="round"/><path d="M415 365 Q488 340 540 285" fill="none" stroke="url(#white)" stroke-width="40" stroke-linecap="round"/>
+<path d="M133 337 Q113 328 94 308" stroke="url(#blue)" stroke-width="36" fill="none" stroke-linecap="round"/><path d="M467 337 Q487 328 506 308" stroke="url(#blue)" stroke-width="36" fill="none" stroke-linecap="round"/>
+<g fill="url(#white)" stroke="#8daab8" stroke-width="3"><path d="M47 280 Q16 252 22 239 Q31 226 65 252 L78 267 Q91 281 77 299 Q62 311 47 280Z"/><path d="M553 280 Q584 252 578 239 Q569 226 535 252 L522 267 Q509 281 523 299 Q538 311 553 280Z"/></g>
+<!-- piernas -->
+<path d="M235 500 L220 570 Q214 600 248 608 L283 606 Q300 600 294 577 L290 510Z" fill="url(#white)" stroke="#829eac" stroke-width="5"/><path d="M310 510 L306 577 Q300 600 317 606 L352 608 Q386 600 380 570 L365 500Z" fill="url(#white)" stroke="#829eac" stroke-width="5"/>
+<path d="M221 568 Q253 585 292 572 L294 594 Q258 615 224 596Z M307 572 Q347 585 379 568 L376 596 Q340 615 306 594Z" fill="url(#blue)"/>
+<!-- torso -->
+<path d="M205 345 Q300 315 395 345 L425 488 Q419 535 375 545 L225 545 Q181 535 175 488Z" fill="url(#white)" stroke="#91aebb" stroke-width="6"/>
+<path d="M184 463 Q300 490 416 463 L408 514 Q395 548 355 550 L245 550 Q205 548 192 514Z" fill="url(#blue)"/>
+<path d="M203 360 Q300 338 397 360" fill="none" stroke="url(#blue)" stroke-width="20"/>
+<!-- escudo -->
+<path d="M250 400 L270 382 L330 382 L350 400 L343 458 L300 478 L257 458Z" fill="#f4eee4" stroke="#8d4b32" stroke-width="5"/><path d="M258 405 L342 405 L338 449 L300 467 L262 449Z" fill="#17466d" stroke="#c7a56a" stroke-width="3"/><text x="300" y="402" text-anchor="middle" font-size="19" font-weight="900" fill="#b23e35">RUTA</text><text x="300" y="447" text-anchor="middle" font-size="36" font-weight="900" fill="#fff">5105</text>
+<!-- cabeza -->
+<path d="M300 20 L300 3" stroke="#7ce7ff" stroke-width="8" stroke-linecap="round"/><circle cx="300" cy="4" r="7" fill="#fff"/>
+<path d="M80 125 Q75 45 165 40 Q300 5 435 40 Q525 45 520 125 L520 300 Q515 355 455 360 L145 360 Q85 355 80 300Z" fill="url(#white)" stroke="#91aebb" stroke-width="7"/>
+<path d="M145 43 Q300 10 455 43 L480 92 Q300 65 120 92Z" fill="url(#blue)" stroke="#56c9ef" stroke-width="4"/>
+<rect x="250" y="28" width="100" height="28" rx="13" fill="#607985" stroke="#a9c3ce" stroke-width="4"/>
+<path d="M88 160 Q54 145 55 195 L55 250 Q58 285 91 280Z M512 160 Q546 145 545 195 L545 250 Q542 285 509 280Z" fill="url(#blue)" stroke="#83b4c8" stroke-width="5"/>
+<rect x="125" y="110" width="350" height="218" rx="92" fill="url(#screen)" stroke="#d6e4eb" stroke-width="10"/>
+<g id="face" fill="#f4ffff" filter="url(#none)"><g id="eyes"><path id="eyeL" d="M190 220 Q215 170 240 220" fill="none" stroke="#f5ffff" stroke-width="13" stroke-linecap="round" stroke-dasharray="2 5"/><path id="eyeR" d="M360 220 Q385 170 410 220" fill="none" stroke="#f5ffff" stroke-width="13" stroke-linecap="round" stroke-dasharray="2 5"/></g><g id="mouth"><path d="M265 260 Q300 290 335 260" fill="none" stroke="#f5ffff" stroke-width="13" stroke-linecap="round" stroke-dasharray="2 5"/></g></g>
+</svg></div><div class="bubble" id="bubble">¡Hola! Soy tu asistente de Ruta 5105.</div></section>
+<section class="panel"><h2>Prueba sus expresiones</h2><div class="buttons"><button data-face="hello">👋 Saludar</button><button data-face="wink">😉 Guiño</button><button data-face="think">🤔 Pensar</button><button data-face="surprise">😮 Sorpresa</button><button data-face="love">💙 Cariño</button><button data-face="sleep">😴 Dormir</button><button data-face="dance">🕺 Bailar</button><button data-face="happy">😊 Sonreír</button></div></section><footer>Personaje digital · Ruta 5105</footer></main><script src="js/robot.js"></script></body></html>
